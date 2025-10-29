@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Vista 3 - Conductores de la Escudería McLaren</title>
+</head>
+<body>
+<h2>Vista 3 – Filtrado con Programación Funcional</h2>
+
+<h3>Conductores que pertenecen a la Escudería McLaren</h3>
+<p>Lista de pilotos seleccionados por su escudería:</p>
+<ul>
+    <li th:each="nombre : ${conductoresFerrari}" th:text="${nombre}"></li>
+</ul>
+
+</body>
+</html>

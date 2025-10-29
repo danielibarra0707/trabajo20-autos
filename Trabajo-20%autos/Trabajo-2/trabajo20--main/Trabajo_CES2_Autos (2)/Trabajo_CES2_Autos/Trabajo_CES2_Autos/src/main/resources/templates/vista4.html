@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Vista 4 - Total de Vueltas Rápidas</title>
+</head>
+<body>
+<h2>Vista 4 – Total de Vueltas Rápidas por Conductor</h2>
+
+<table border="1">
+    <thead>
+    <tr>
+        <th>Conductor</th>
+        <th>Total de Vueltas Rápidas</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="entry : ${resultados}">
+        <td th:text="${entry.key}"></td>
+        <td th:text="${entry.value}"></td>
+    </tr>
+    </tbody>
+</table>
+
+</body>
+</html>

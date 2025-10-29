@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Vista 2 - Iteradores Conductores</title>
+</head>
+<body>
+<h2>Vista 2 – Iteradores Conductores</h2>
+
+<h3>Stack (ListIterator)</h3>
+<ul>
+    <li th:each="texto : ${desdeStack}" th:text="${texto}"></li>
+</ul>
+
+<h3>Deque Mecánico (Iterator)</h3>
+<ul>
+    <li th:each="texto : ${desdeDeque}" th:text="${texto}"></li>
+</ul>
+
+</body>
+</html>
